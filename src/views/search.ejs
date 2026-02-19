@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Results</title>
+</head>
+<body>
+    <h1>Search Results for "<%= searchQuery %>"</h1>
+    <a href="/">Back to Home</a>
+    
+    <% if (books.length > 0) { %>
+        <ul>
+            <% books.forEach(book => { %>
+                <li><strong><%= book.title %></strong> by <%= book.author %></li>
+            <% }) %>
+        </ul>
+    <% } else { %>
+        <p>No books found.</p>
+    <% } %>
+</body>
+</html>

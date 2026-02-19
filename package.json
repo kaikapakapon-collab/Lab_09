@@ -8,6 +8,7 @@
     "start": "node dist/server.js"
   },
   "dependencies": {
+    "ejs": "^4.0.1",
     "express": "^4.22.1"
   },
   "devDependencies": {

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>All Books</title>
+</head>
+<body>
+    <h1>All Books</h1>
+    <a href="/">Back to Home</a>
+    
+    <ul>
+        <% books.forEach(book => { %>
+            <li><strong><%= book.title %></strong> by <%= book.author %></li>
+        <% }) %>
+    </ul>
+
+    <hr>
+    <h2>Add a New Book</h2>
+    <form action="/books" method="POST">
+        <input type="text" name="title" placeholder="Book Title" required>
+        <input type="text" name="author" placeholder="Author Name" required>
+        <button type="submit">Add Book</button>
+    </form>
+</body>
+</html>
